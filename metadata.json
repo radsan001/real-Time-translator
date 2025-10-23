@@ -1,0 +1,7 @@
+{
+  "name": "Real-time Audio Transcriber",
+  "description": "An application that transcribes user audio from their microphone in real-time using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
